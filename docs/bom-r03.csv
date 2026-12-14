@@ -1,0 +1,106 @@
+﻿位号,值/订货型号,封装,LCSC（已核）,贴装
+J1,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,C3020560,装
+U6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,,装
+R1,5.1k,Resistor_SMD:R_0603_1608Metric,,装
+R2,5.1k,Resistor_SMD:R_0603_1608Metric,,装
+R3,0R,Resistor_SMD:R_0603_1608Metric,,装
+R4,0R,Resistor_SMD:R_0603_1608Metric,,装
+C1,100n,Capacitor_SMD:C_0603_1608Metric,,装
+J9,EXT 5V INPUT,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal",,装
+U2,TPS2116DRLR,Package_TO_SOT_SMD:SOT-583-8,C3235557,装
+U3,AP63203WU-7,Package_TO_SOT_SMD:TSOT-23-6,C780769,装
+R5,330k,Resistor_SMD:R_0603_1608Metric,,装
+R6,100k,Resistor_SMD:R_0603_1608Metric,,装
+C2,4.7u,Capacitor_SMD:C_0603_1608Metric,,装
+C3,1u,Capacitor_SMD:C_0603_1608Metric,,装
+C4,10u,Capacitor_SMD:C_1206_3216Metric,,装
+C5,100n,Capacitor_SMD:C_0603_1608Metric,,装
+L1,4.7uH,Inductor_SMD:L_Coilcraft_XAL4020-XXX,,装
+C6,22u,Capacitor_SMD:C_1206_3216Metric,,装
+U1,STM32G0B1RBT6,Package_QFP:LQFP-64_10x10mm_P0.5mm,C5143679,装
+Y1,32.768kHz 12.5pF,Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm,,装
+Y2,8MHz 12pF,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,,装
+J11,SWD / NRST,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,,装
+BT1,CR1220,Battery:BatteryHolder_Keystone_3000_1x12mm,,装
+J2,Molex 104031-0811,Connector_Card:microSD_HC_Molex_104031-0811,C585350,装
+U7,TPS22919DCKR,Package_TO_SOT_SMD:SOT-363_SC-70-6,,装
+R7,100k,Resistor_SMD:R_0603_1608Metric,,装
+C7,1u,Capacitor_SMD:C_0603_1608Metric,,装
+C8,10u,Capacitor_SMD:C_1206_3216Metric,,装
+C9,100n,Capacitor_SMD:C_0603_1608Metric,,装
+R8,47k,Resistor_SMD:R_0603_1608Metric,,装
+R9,47k,Resistor_SMD:R_0603_1608Metric,,装
+R10,47k,Resistor_SMD:R_0603_1608Metric,,装
+R11,47k,Resistor_SMD:R_0603_1608Metric,,装
+R12,47k,Resistor_SMD:R_0603_1608Metric,,装
+R13,47k,Resistor_SMD:R_0603_1608Metric,,装
+J10,OLED 3V3,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical,,装
+R14,4.7k,Resistor_SMD:R_0603_1608Metric,,装
+R15,4.7k,Resistor_SMD:R_0603_1608Metric,,装
+SW1,REC,Button_Switch_SMD:SW_SPST_TL3342,,装
+R16,10k,Resistor_SMD:R_0603_1608Metric,,装
+D1,Green,LED_SMD:LED_0603_1608Metric,,装
+R17,2.2k,Resistor_SMD:R_0603_1608Metric,,装
+D2,Amber,LED_SMD:LED_0603_1608Metric,,装
+R18,1.5k,Resistor_SMD:R_0603_1608Metric,,装
+R19,100k,Resistor_SMD:R_0603_1608Metric,,装
+R20,150k,Resistor_SMD:R_0603_1608Metric,,装
+C10,100n,Capacitor_SMD:C_0603_1608Metric,,装
+C11,4.7u,Capacitor_SMD:C_0603_1608Metric,,装
+R40,3.3k,Resistor_SMD:R_0603_1608Metric,,装
+C30,220n,Capacitor_SMD:C_0603_1608Metric,,装
+R41,3.3k,Resistor_SMD:R_0603_1608Metric,,装
+C31,220n,Capacitor_SMD:C_0603_1608Metric,,装
+R42,3.3k,Resistor_SMD:R_0603_1608Metric,,装
+C32,220n,Capacitor_SMD:C_0603_1608Metric,,装
+R43,3.3k,Resistor_SMD:R_0603_1608Metric,,装
+C33,220n,Capacitor_SMD:C_0603_1608Metric,,装
+R44,3.3k,Resistor_SMD:R_0603_1608Metric,,装
+C34,220n,Capacitor_SMD:C_0603_1608Metric,,装
+R45,3.3k,Resistor_SMD:R_0603_1608Metric,,装
+C35,220n,Capacitor_SMD:C_0603_1608Metric,,装
+R46,3.3k,Resistor_SMD:R_0603_1608Metric,,装
+C36,220n,Capacitor_SMD:C_0603_1608Metric,,装
+R47,3.3k,Resistor_SMD:R_0603_1608Metric,,装
+C37,220n,Capacitor_SMD:C_0603_1608Metric,,装
+J3,AI0-3 / GND,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-5-3.5-H_1x05_P3.50mm_Horizontal",,装
+U8,TPD4E05U06DQA,Package_SON:USON-10_2.5x1.0mm_P0.5mm,,装
+J4,AI4-7 / GND,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-5-3.5-H_1x05_P3.50mm_Horizontal",,装
+U9,TPD4E05U06DQA,Package_SON:USON-10_2.5x1.0mm_P0.5mm,,装
+R56,1k,Resistor_SMD:R_0603_1608Metric,,装
+R64,100k,Resistor_SMD:R_0603_1608Metric,,装
+R57,1k,Resistor_SMD:R_0603_1608Metric,,装
+R65,100k,Resistor_SMD:R_0603_1608Metric,,装
+R58,1k,Resistor_SMD:R_0603_1608Metric,,装
+R66,100k,Resistor_SMD:R_0603_1608Metric,,装
+R59,1k,Resistor_SMD:R_0603_1608Metric,,装
+R67,100k,Resistor_SMD:R_0603_1608Metric,,装
+R60,1k,Resistor_SMD:R_0603_1608Metric,,装
+R68,100k,Resistor_SMD:R_0603_1608Metric,,装
+R61,1k,Resistor_SMD:R_0603_1608Metric,,装
+R69,100k,Resistor_SMD:R_0603_1608Metric,,装
+R62,1k,Resistor_SMD:R_0603_1608Metric,,装
+R70,100k,Resistor_SMD:R_0603_1608Metric,,装
+R63,1k,Resistor_SMD:R_0603_1608Metric,,装
+R71,100k,Resistor_SMD:R_0603_1608Metric,,装
+J5,DI0-3 / GND,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-5-3.5-H_1x05_P3.50mm_Horizontal",,装
+U10,TPD4E05U06DQA,Package_SON:USON-10_2.5x1.0mm_P0.5mm,,装
+J6,DI4-7 / GND,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-5-3.5-H_1x05_P3.50mm_Horizontal",,装
+U11,TPD4E05U06DQA,Package_SON:USON-10_2.5x1.0mm_P0.5mm,,装
+U4,TCAN332GDR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,C191010,装
+D3,NUP2105LT1G,Package_TO_SOT_SMD:SOT-23,,装
+J7,CAN H L GND,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-3-3.5-H_1x03_P3.50mm_Horizontal",,装
+R21,120R,Resistor_SMD:R_0603_1608Metric,,DNP
+C12,100n,Capacitor_SMD:C_0603_1608Metric,,装
+U5,THVD1450DR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,C2671361,装
+J8,485 A B GND,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-3-3.5-H_1x03_P3.50mm_Horizontal",,装
+R22,120R,Resistor_SMD:R_0603_1608Metric,,DNP
+C13,100n,Capacitor_SMD:C_0603_1608Metric,,装
+C14,18p tune,Capacitor_SMD:C_0603_1608Metric,,装
+C15,18p tune,Capacitor_SMD:C_0603_1608Metric,,装
+C16,18p,Capacitor_SMD:C_0603_1608Metric,,装
+C17,18p,Capacitor_SMD:C_0603_1608Metric,,装
+R23,0R,Resistor_SMD:R_0603_1608Metric,,装
+C18,100n,Capacitor_SMD:C_0603_1608Metric,,装
+TP1,3V3,TestPoint:TestPoint_Pad_D1.5mm,,装
+TP2,GND,TestPoint:TestPoint_Pad_D1.5mm,,装

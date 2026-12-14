@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "FieldLog06") (type "KiCad") (uri "${KIPRJMOD}/FieldLog06.pretty") (options "") (descr "Verified local land geometry")))
