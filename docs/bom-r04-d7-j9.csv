@@ -1,0 +1,120 @@
+﻿位号,设计值,封装,订货型号,LCSC,规格,贴装,采购备注,来源
+BT1,CR1220,Battery:BatteryHolder_Keystone_3000_1x12mm,Keystone 3000,C238097,,装,电池座；另购 CR1220；手焊,https://www.lcsc.com/product-detail/C238097.html
+C1,100n,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C1591,50 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C1591.html
+C2,4.7u,Capacitor_SMD:C_0603_1608Metric,CL10A475KO8NNNC,C19666,16 V / X5R / 10%,装,,https://www.lcsc.com/product-detail/C19666.html
+C3,1u,Capacitor_SMD:C_0603_1608Metric,CL10B105KA8NNNC,C29936,25 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C29936.html
+C4,10u,Capacitor_SMD:C_1206_3216Metric,CL31B106KOHNNNE,C47971,16 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C47971.html
+C5,100n,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C1591,50 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C1591.html
+C6,22u,Capacitor_SMD:C_1206_3216Metric,CL31A226KOHNNNE,C90146,16 V / X5R / 10%,装,,https://www.lcsc.com/product-detail/C90146.html
+C7,10u,Capacitor_SMD:C_0603_1608Metric,CL10A106MO8NQNC,C92487,16 V / X5R / 20%,装,,https://www.lcsc.com/product-detail/C92487.html
+C8,10u,Capacitor_SMD:C_1206_3216Metric,CL31B106KOHNNNE,C47971,16 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C47971.html
+C9,100n,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C1591,50 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C1591.html
+C10,100n,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C1591,50 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C1591.html
+C11,4.7u,Capacitor_SMD:C_0603_1608Metric,CL10A475KO8NNNC,C19666,16 V / X5R / 10%,装,,https://www.lcsc.com/product-detail/C19666.html
+C12,100n,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C1591,50 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C1591.html
+C13,100n,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C1591,50 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C1591.html
+C14,10p,Capacitor_SMD:C_0603_1608Metric,CL10C100JB8NNNC,C1634,50 V / C0G / 5%,装,,https://www.lcsc.com/product-detail/C1634.html
+C15,10p,Capacitor_SMD:C_0603_1608Metric,CL10C100JB8NNNC,C1634,50 V / C0G / 5%,装,,https://www.lcsc.com/product-detail/C1634.html
+C16,18p,Capacitor_SMD:C_0603_1608Metric,CC0603FRNPO9BN180,C527046,50 V / C0G / 1%,装,,https://www.lcsc.com/product-detail/C527046.html
+C17,18p,Capacitor_SMD:C_0603_1608Metric,CC0603FRNPO9BN180,C527046,50 V / C0G / 1%,装,,https://www.lcsc.com/product-detail/C527046.html
+C18,100n,Capacitor_SMD:C_0402_1005Metric,CL05B104KO5NNNC,C1525,16 V / X7R / 10% / 0402,装,,https://www.lcsc.com/product-detail/C1525.html
+C19,1u,Capacitor_SMD:C_0402_1005Metric,CL05A105KA5NQNC,C52923,25 V / X5R / 10% / 0402,装,VREF+直流偏压有效容量须核；R23装配时关闭内部VREFBUF,https://www.lcsc.com/product-detail/C52923.html
+C20,100n,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C1591,50 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C1591.html
+C21,22u,Capacitor_SMD:C_1206_3216Metric,CL31A226KOHNNNE,C90146,16 V / X5R / 10%,装,,https://www.lcsc.com/product-detail/C90146.html
+C22,100n 100V,Capacitor_SMD:C_0805_2012Metric,CL21B104KCFNNNE,C28233,100 V / X7R / 10% / 0805,装,,https://www.lcsc.com/product-detail/C28233.html
+C23,47n,Capacitor_SMD:C_0603_1608Metric,CL10B473KB8NNNC,C1622,50 V / X7R / 10% / 0603,装,,https://www.lcsc.com/product-detail/C1622.html
+C30,220n,Capacitor_SMD:C_0603_1608Metric,CL10B224KA8NNNC,C21120,25 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C21120.html
+C31,220n,Capacitor_SMD:C_0603_1608Metric,CL10B224KA8NNNC,C21120,25 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C21120.html
+C32,220n,Capacitor_SMD:C_0603_1608Metric,CL10B224KA8NNNC,C21120,25 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C21120.html
+C33,220n,Capacitor_SMD:C_0603_1608Metric,CL10B224KA8NNNC,C21120,25 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C21120.html
+C34,220n,Capacitor_SMD:C_0603_1608Metric,CL10B224KA8NNNC,C21120,25 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C21120.html
+C35,220n,Capacitor_SMD:C_0603_1608Metric,CL10B224KA8NNNC,C21120,25 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C21120.html
+C36,220n,Capacitor_SMD:C_0603_1608Metric,CL10B224KA8NNNC,C21120,25 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C21120.html
+C37,220n,Capacitor_SMD:C_0603_1608Metric,CL10B224KA8NNNC,C21120,25 V / X7R / 10%,装,,https://www.lcsc.com/product-detail/C21120.html
+D1,Green,LED_SMD:LED_0603_1608Metric,KT-0603G,C12624,,装,,https://www.lcsc.com/product-detail/C12624.html
+D2,Amber,LED_SMD:LED_0603_1608Metric,KT-0603Y,C2287,,装,黄色目录件作试样，精准琥珀色需确认,https://www.lcsc.com/product-detail/C2287.html
+D3,NUP2105LT1G,Package_TO_SOT_SMD:SOT-23,NUP2105LT1G,C14486,,装,,https://www.lcsc.com/product-detail/C14486.html
+D4,SMBJ30CA,Diode_SMD:D_SMB,SMBJ30CA,C83847,30 V VRWM / 48.4 V at 12.4 A 10/1000 µs,装,只保护 U12 入口，不承担 U2 的 6 V 限制,https://www.lcsc.com/product-detail/C83847.html
+F1,2920L110/60MR,FieldLog06:PTC_Littelfuse_2920L110_60MR,2920L110/60MR,C315903,60 V / 1.10 A hold / 2920,装,底面；按最高工作温度降额并实测启动和保护响应,https://www.lcsc.com/product-detail/C315903.html
+J1,USB4105-GF-A,FieldLog06:USB4105-GF-NPTH-Guard,USB4105-GF-A,C3020560,,装,,https://www.lcsc.com/product-detail/C3020560.html
+J2,Molex 104031-0811,Connector_Card:microSD_HC_Molex_104031-0811,Molex 104031-0811,C585350,,装,,https://www.lcsc.com/product-detail/C585350.html
+J3,AI0-3 / GND,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-5-3.5-H_1x05_P3.50mm_Horizontal",1984646,C3818418,,装,,https://www.lcsc.com/product-detail/C3818418.html
+J4,AI4-7 / GND,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-5-3.5-H_1x05_P3.50mm_Horizontal",1984646,C3818418,,装,,https://www.lcsc.com/product-detail/C3818418.html
+J5,DI0-3 / GND,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-5-3.5-H_1x05_P3.50mm_Horizontal",1984646,C3818418,,装,,https://www.lcsc.com/product-detail/C3818418.html
+J6,DI4-7 / GND,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-5-3.5-H_1x05_P3.50mm_Horizontal",1984646,C3818418,,装,,https://www.lcsc.com/product-detail/C3818418.html
+J7,CAN H L GND,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-3-3.5-H_1x03_P3.50mm_Horizontal",1984620,C3816291,,装,,https://www.lcsc.com/product-detail/C3816291.html
+J8,485 A B GND,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-3-3.5-H_1x03_P3.50mm_Horizontal",1984620,C3816291,,装,,https://www.lcsc.com/product-detail/C3816291.html
+J9,EXT 5V INPUT,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal",1984617,C3819527,,装,,https://www.lcsc.com/product-detail/C3819527.html
+J10,OLED 3V3,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical,2.54-1*4P,C2718488,,装,,https://www.lcsc.com/product-detail/C2718488.html
+J11,SWD / NRST,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,PZ254V-11-05P,C492404,,装,,https://www.lcsc.com/product-detail/C492404.html
+L1,4.7uH,Inductor_SMD:L_Wuerth_MAPI-3020,Würth 74438336047,,4.7 µH / Isat(30%) 5.15 A typ / Isat(10%) 2.4 A typ / 158 mΩ max,装,单独采购；LCSC 无已核实料号；必须实测温升和纹波,https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/74438336047/4969330
+R1,5.1k,Resistor_SMD:R_0603_1608Metric,0603WAF5101T5E,C23186,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C23186.html
+R2,5.1k,Resistor_SMD:R_0603_1608Metric,0603WAF5101T5E,C23186,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C23186.html
+R3,0R,Resistor_SMD:R_0603_1608Metric,0603WAF0000T5E,C21189,0603 / 0.1 W / 75 V / 0 Ω jumper,装,,https://www.lcsc.com/product-detail/C21189.html
+R4,0R,Resistor_SMD:R_0603_1608Metric,0603WAF0000T5E,C21189,0603 / 0.1 W / 75 V / 0 Ω jumper,装,,https://www.lcsc.com/product-detail/C21189.html
+R5,330k,Resistor_SMD:R_0603_1608Metric,0603WAF3303T5E,C23137,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C23137.html
+R6,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25803.html
+R7,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25803.html
+R8,47k,Resistor_SMD:R_0603_1608Metric,0603WAF4702T5E,C25819,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25819.html
+R9,47k,Resistor_SMD:R_0603_1608Metric,0603WAF4702T5E,C25819,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25819.html
+R10,47k,Resistor_SMD:R_0603_1608Metric,0603WAF4702T5E,C25819,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25819.html
+R11,47k,Resistor_SMD:R_0603_1608Metric,0603WAF4702T5E,C25819,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25819.html
+R12,47k,Resistor_SMD:R_0603_1608Metric,0603WAF4702T5E,C25819,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25819.html
+R13,47k,Resistor_SMD:R_0603_1608Metric,0603WAF4702T5E,C25819,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25819.html
+R14,4.7k,Resistor_SMD:R_0603_1608Metric,0603WAF4701T5E,C23162,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C23162.html
+R15,4.7k,Resistor_SMD:R_0603_1608Metric,0603WAF4701T5E,C23162,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C23162.html
+R16,10k,Resistor_SMD:R_0603_1608Metric,0603WAF1002T5E,C25804,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25804.html
+R17,2.2k,Resistor_SMD:R_0603_1608Metric,0603WAF2201T5E,C4190,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C4190.html
+R18,1.5k,Resistor_SMD:R_0603_1608Metric,0603WAF1501T5E,C22843,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C22843.html
+R19,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25803.html
+R20,150k,Resistor_SMD:R_0603_1608Metric,0603WAF1503T5E,C22807,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C22807.html
+R21,120R,Resistor_SMD:R_0603_1608Metric,0603WAF1200T5E,C22787,0603 / 0.1 W / 75 V / 1%,DNP,,https://www.lcsc.com/product-detail/C22787.html
+R22,120R,Resistor_SMD:R_0603_1608Metric,0603WAF1200T5E,C22787,0603 / 0.1 W / 75 V / 1%,DNP,,https://www.lcsc.com/product-detail/C22787.html
+R23,0R,Resistor_SMD:R_0402_1005Metric,0402WGF0000TCE,C17168,0 Ω / 62.5 mW / 0402,装,,https://www.lcsc.com/product-detail/C17168.html
+R40,3.3k,Resistor_SMD:R_0603_1608Metric,0603WAF3301T5E,C22978,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C22978.html
+R41,3.3k,Resistor_SMD:R_0603_1608Metric,0603WAF3301T5E,C22978,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C22978.html
+R42,3.3k,Resistor_SMD:R_0603_1608Metric,0603WAF3301T5E,C22978,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C22978.html
+R43,3.3k,Resistor_SMD:R_0603_1608Metric,0603WAF3301T5E,C22978,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C22978.html
+R44,3.3k,Resistor_SMD:R_0603_1608Metric,0603WAF3301T5E,C22978,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C22978.html
+R45,3.3k,Resistor_SMD:R_0603_1608Metric,0603WAF3301T5E,C22978,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C22978.html
+R46,3.3k,Resistor_SMD:R_0603_1608Metric,0603WAF3301T5E,C22978,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C22978.html
+R47,3.3k,Resistor_SMD:R_0603_1608Metric,0603WAF3301T5E,C22978,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C22978.html
+R56,1k,Resistor_SMD:R_0603_1608Metric,0603WAF1001T5E,C21190,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C21190.html
+R57,1k,Resistor_SMD:R_0603_1608Metric,0603WAF1001T5E,C21190,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C21190.html
+R58,1k,Resistor_SMD:R_0603_1608Metric,0603WAF1001T5E,C21190,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C21190.html
+R59,1k,Resistor_SMD:R_0603_1608Metric,0603WAF1001T5E,C21190,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C21190.html
+R60,1k,Resistor_SMD:R_0603_1608Metric,0603WAF1001T5E,C21190,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C21190.html
+R61,1k,Resistor_SMD:R_0603_1608Metric,0603WAF1001T5E,C21190,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C21190.html
+R62,1k,Resistor_SMD:R_0603_1608Metric,0603WAF1001T5E,C21190,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C21190.html
+R63,1k,Resistor_SMD:R_0603_1608Metric,0603WAF1001T5E,C21190,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C21190.html
+R64,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25803.html
+R65,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25803.html
+R66,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25803.html
+R67,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25803.html
+R68,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25803.html
+R69,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25803.html
+R70,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25803.html
+R71,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C25803.html
+R80,100R,Resistor_SMD:R_0603_1608Metric,0603WAF1000T5E,C22775,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C22775.html
+R81,357k 0.1%,Resistor_SMD:R_0603_1608Metric,PTFR0603B357KP9,C2849074,357 kΩ / 0.1% / 0603,装,,https://www.lcsc.com/product-detail/C2849074.html
+R82,100k 0.1%,Resistor_SMD:R_0603_1608Metric,RT0603BRD07100KL,C122538,100 kΩ / 0.1% / 0603,装,,https://www.lcsc.com/product-detail/C122538.html
+R83,15k 1%,Resistor_SMD:R_0603_1608Metric,0603WAF1502T5E,C22809,0603 / 0.1 W / 75 V / 1%,装,,https://www.lcsc.com/product-detail/C22809.html
+R84,330k 1%,Resistor_SMD:R_0603_1608Metric,RC0603FR-07330KL,C114618,330 kΩ / 1% / 0603,装,UVLO 分压；底面,https://www.lcsc.com/product-detail/C114618.html
+R85,150k 1%,Resistor_SMD:R_0603_1608Metric,RC0603FR-07150KL,C114660,150 kΩ / 1% / 0603,装,UVLO 分压；底面,https://www.lcsc.com/product-detail/C114660.html
+SW1,REC,Button_Switch_SMD:SW_SPST_TL3342,TL3342F160QG,C2886898,,装,,https://www.lcsc.com/product-detail/C2886898.html
+TP1,3V3,TestPoint:TestPoint_Pad_D1.5mm,,,,装,PCB 测试焊盘，非采购,
+TP2,GND,TestPoint:TestPoint_Pad_D1.5mm,,,,装,PCB 测试焊盘，非采购,
+U1,STM32G0B1RBT6,Package_QFP:LQFP-64_10x10mm_P0.5mm,STM32G0B1RBT6,C5143679,,装,,https://www.lcsc.com/product-detail/C5143679.html
+U2,TPS2116DRLR,Package_TO_SOT_SMD:SOT-583-8,TPS2116DRLR,C3235557,,装,,https://www.lcsc.com/product-detail/C3235557.html
+U3,AP63203WU-7,Package_TO_SOT_SMD:TSOT-23-6,AP63203WU-7,C780769,,装,,https://www.lcsc.com/product-detail/C780769.html
+U4,TCAN332GDR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TCAN332GDR,C191010,,装,,https://www.lcsc.com/product-detail/C191010.html
+U5,THVD1450DR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,THVD1450DR,C2671361,,装,,https://www.lcsc.com/product-detail/C2671361.html
+U6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,USBLC6-2SC6,C7519,,装,,https://www.lcsc.com/product-detail/C7519.html
+U7,TPS22919DCKR,Package_TO_SOT_SMD:SOT-363_SC-70-6,TPS22919DCKR,C2149796,,装,,https://www.lcsc.com/product-detail/C2149796.html
+U8,TPD4E05U06DQA,Package_SON:USON-10_2.5x1.0mm_P0.5mm,TPD4E05U06DQAR,C138714,,装,,https://www.lcsc.com/product-detail/C138714.html
+U9,TPD4E05U06DQA,Package_SON:USON-10_2.5x1.0mm_P0.5mm,TPD4E05U06DQAR,C138714,,装,,https://www.lcsc.com/product-detail/C138714.html
+U10,TPD4E05U06DQA,Package_SON:USON-10_2.5x1.0mm_P0.5mm,TPD4E05U06DQAR,C138714,,装,,https://www.lcsc.com/product-detail/C138714.html
+U11,TPD4E05U06DQA,Package_SON:USON-10_2.5x1.0mm_P0.5mm,TPD4E05U06DQAR,C138714,,装,,https://www.lcsc.com/product-detail/C138714.html
+U12,TPS26600PWPR,Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.66x2.46mm,TPS26600PWPR,C544399,HTSSOP-16 EP / 4.2–60 V,装,RTN 与 GND 不短接；动态过冲待测,https://www.lcsc.com/product-detail/C544399.html
+Y1,32.768kHz 7pF,Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm,Q13FC13500002,C48615,32.768 kHz / 7 pF / 3215-2P,装,C14/C15 起始 10 pF；需验证起振,https://www.lcsc.com/product-detail/C48615.html
+Y2,8MHz 12pF,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,SOSET 3225 8M 12PF 10PPM,C5181478,8 MHz / 12 pF / 3225-4P,装,拟用料；确认脚 2/4 接壳、ESR 和起振后才放行,https://www.lcsc.com/product-detail/C5181478.html
